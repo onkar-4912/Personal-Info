@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f9;
+    color: #333;
+    line-height: 1.6;
+    padding: 30px;
+}
+
+h1 {
+    color: #0066cc;
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+h2 {
+    color: #444;
+    border-bottom: 2px solid #0066cc;
+    padding-bottom: 5px;
+    margin-top: 25px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+ul {
+    font-size: 18px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+.name {
+    font-size: 24px;
+    font-weight: bold;
+    color: #cc9600;
+}
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.linkedin-btn {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #0077b5;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.linkedin-btn:hover {
+    background-color: #005582;
+}
+/* Toggle button */
+.toggle-btn {
+    float: right;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #333;
+    color: white;
+    font-weight: bold;
+}
+
+/* DARK MODE */
+body.dark-mode {
+    background: #121212;
+    color: #e0e0e0;
+}
+
+body.dark-mode .container {
+    background: #1e1e1e;
+    box-shadow: 0 0 15px rgba(255,255,255,0.05);
+}
+
+body.dark-mode h1 {
+    color: #4dabf7;
+}
+
+body.dark-mode h2 {
+    color: #ccc;
+    border-bottom: 2px solid #4dabf7;
+}
+
+body.dark-mode .linkedin-btn {
+    background-color: #0a66c2;
+}
+.skills-container {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    color: #0a0101;
+
+}
+
+.skills-container ul {
+    list-style: none;
+    padding: 0;
+    flex: 1;
+}
+
+.skills-container li {
+    background: #abcce2;
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+.certifications {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.cert-card {
+    background: #abcce2;
+    padding: 15px;
+    border-radius: 10px;
+    width: 220px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.cert-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(216, 9, 9, 0.2);
+}
+
+.cert-card h3 {
+    margin: 0;
+    color: #0077b5;
+}
+
+.cert-card p {
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+h1 {
+    margin-bottom: 15px;
+}
+
+h2 {
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 10px;
+}
+.skills-container {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+.certifications {
+    margin-top: 10px;
+}
+.button-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.resume-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #16a34a, #22c55e);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.resume-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(34,197,94,0.4);
+}
+.projects-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.project-card {
+    flex: 1;
+    min-width: 260px;
+    background: abcce2;
+    border-left: 5px solid #2563eb;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(20, 209, 14, 0.18);
+}
+
+.project-card h3 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    font-size: 15px;
+    line-height: 1.6;
+}
